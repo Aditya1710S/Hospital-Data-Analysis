@@ -1,0 +1,29 @@
+# Excel temporary / lock files
+~$*.xlsx
+~$*.xlsm
+*.tmp
+*.bak
+
+# Python cache & virtual environments (if used during development)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Environment / secrets / credentials
+.env
+*.key
+*.pem
+credentials.json
+
+# Scratch / intermediate exports
+*.pdf
+*.log
+scratch/
